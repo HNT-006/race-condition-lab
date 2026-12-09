@@ -1,5 +1,5 @@
 public class Main {
-    private static final int INCREMENT_PER_THREAD = 1_000_000;
+    private static final int INCREMENT_PER_THREAD = 10_000_000;
     public static void main(String[] args) {
         int[] threadcount = {2, 4, 8};
         for (int count: threadcount){
