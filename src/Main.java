@@ -11,6 +11,9 @@ public class Main {
 
             AtomicCounter atomicCounter = new AtomicCounter();
             runTest("Atomic Counter", atomicCounter, count);
+
+            AdderCounter adderCounter = new AdderCounter();
+            runTest("LongAdder", adderCounter, count);
         }
     }
     private static void runTest(String name, Counter counter, int threadcount){
